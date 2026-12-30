@@ -14,7 +14,7 @@ There is also [ODriveFPGA](https://github.com/madcowswe/ODriveFPGA), which conta
 ## Odrive v3 board
 The pinout from the microcontroller to the board is documented [here](https://docs.google.com/spreadsheets/d/1QXDCs1IRtUyG__M_9WruWOheywb-GhOwFtfPcHuN2Fg/edit?usp=sharing).
 
-To follow a pin from the spreadsheet to the board, open the v3 [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fodriverobotics%2FODriveHardware%2Ftree%2Fmaster%2Fv3&view=schematic&document=Top.SchDoc) and [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fodriverobotics%2FODriveHardware%2Ftree%2Fmaster%2Fv3&view=pcb) in your browser with ECAD Forge.
+ECAD Forge · [v3 schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fodriverobotics%2FODriveHardware%2Ftree%2Fmaster%2Fv3&view=schematic&document=Top.SchDoc) · [v3 PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fodriverobotics%2FODriveHardware%2Ftree%2Fmaster%2Fv3&view=pcb)
 
 ### Pictures!
 ![Odrive v3.1 top](https://cdn.hackaday.io/images/8135651482554401117.png)
